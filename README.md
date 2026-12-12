@@ -172,15 +172,7 @@ Writes the final GDSII file for the completed layout. Cleanup then finishes the 
 
 ---
 
-## 🖼️ Screenshots
 
-Add your screenshots to an `images/` folder and reference them here, for example:
-
-```markdown
-![Qflow GUI](images/qflow_main.png)
-![Placement](images/placement.png)
-![Routed layout](images/routing.png)
-![Final layout](images/final_layout.png)
 ```
 
 ---
